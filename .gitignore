@@ -1,0 +1,22 @@
+# Archivos de respaldo y temporales de Proteus
+*.pdsbak
+*.DBK
+*.SDF
+*.LDF
+Backup Of*
+Last Loaded*
+Project Clips/
+
+# Compilados y archivos temporales de Arduino IDE
+*.elf
+*.bin
+*.eep
+*.tmp
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
